@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated test artifacts
+playwright-report/
+test-results/
+
+# Generated application state and execution outputs
+backend/artifacts/*.txt
+backend/data/*.json
+backend/reports/run_*.json
+backend/reports/run_*.pdf
+backend/screenshots/run_*.png
+
+backend/reports/data/*.json
