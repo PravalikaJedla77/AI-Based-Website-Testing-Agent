@@ -29,13 +29,12 @@ Backend: Python, FastAPI, Playwright, Pydantic, ReportLab.
 4. Install dependencies: pip install -r requirements.txt
 5. Install browser: playwright install chromium
 
-## Project Background
+### Project Background
 
-Developed as a college mini project by a student team.
+Developed as a college mini project to automate website testing using AI-assisted test generation and browser automation.
 
-Original project repository:
-https://github.com/Jaksanishruthi/Automated_Website_Testing_Agent
+Original project repository: Automated Website Testing Agent
 
-## License
+### License
 
 No license has been specified. All rights remain with their respective copyright holders.
